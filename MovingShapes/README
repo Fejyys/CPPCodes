@@ -1,0 +1,17 @@
+This project was a Computer Graphics Assignment, the goal was, given 3 different objectives, create a certain 3 dimensional shape, clone it and allow them to move in a certain way, alongside with having an UI option to start spinning them around the Y-axis.
+The rendering engine was given as template, my contribution in the project was the creation of the shapes alongside their movements.
+
+How to run:
+
+Ensure you have vcpkg installed.
+git clone https://github.com/Microsoft/vcpkg.git
+cd vcpkg
+bootstrap-vcpkg.bat
+vcpkg.exe integrate install
+
+This project was made using a now obsolete version of SDL, as such ensure you have a folder that holds all files from the following folder:
+https://github.com/microsoft/vcpkg/tree/935b5c81c21f9a97a692a75728e4fc3443882937/ports/imgui 
+Then run
+vcpkg install SDL2 SDL2-image[libjpeg-turbo] glew glm imgui[sdl2-binding,opengl3-binding] --triplet x64-windows --overlay-ports=(Absolute path to the folder that holds an imgui folder with the files)
+
+Run the project in visual studio

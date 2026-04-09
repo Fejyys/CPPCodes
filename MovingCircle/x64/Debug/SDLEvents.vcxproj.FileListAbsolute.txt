@@ -1,0 +1,3 @@
+C:\Users\Eyusi\Downloads\SDLEvents\SDLEvents\x64\Debug\SDLEvents.vcxproj.CopyComplete
+C:\Users\Eyusi\Downloads\SDLEvents\SDLEvents\x64\Debug\SDLEvents.exe
+C:\Users\Eyusi\Downloads\SDLEvents\SDLEvents\x64\Debug\SDL2d.dll

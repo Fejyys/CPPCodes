@@ -1,0 +1,8 @@
+C:\Users\Eyusi\Downloads\GTOJERBead-1\GTOJERBead\x64\Debug\WorldTransform_NoPyramid.vcxproj.CopyComplete
+C:\Users\Eyusi\Downloads\GTOJERBead-1\GTOJERBead\x64\Debug\WorldTransform_NoPyramid.exe
+C:\Users\Eyusi\Downloads\GTOJERBead-1\GTOJERBead\x64\Debug\glew32d.dll
+C:\Users\Eyusi\Downloads\GTOJERBead-1\GTOJERBead\x64\Debug\SDL2d.dll
+C:\Users\Eyusi\Downloads\GTOJERBead-1\GTOJERBead\x64\Debug\SDL2_imaged.dll
+C:\Users\Eyusi\Downloads\GTOJERBead-1\GTOJERBead\x64\Debug\jpeg62.dll
+C:\Users\Eyusi\Downloads\GTOJERBead-1\GTOJERBead\x64\Debug\libpng16d.dll
+C:\Users\Eyusi\Downloads\GTOJERBead-1\GTOJERBead\x64\Debug\zlibd1.dll

@@ -1,0 +1,2 @@
+In this folder is a small project I have made for Computer Graphics course, upon running the project a square with a circle around it is rendered.
+By pressing any of the W-A-S-D buttons the square starts moving, with the circle becoming a half circle and indicates the direction of movement.

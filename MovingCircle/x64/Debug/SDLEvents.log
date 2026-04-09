@@ -1,0 +1,9 @@
+﻿  main.cpp
+C:\Users\Eyusi\Downloads\SDLEvents\SDLEvents\main.cpp(32,49): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\Eyusi\Downloads\SDLEvents\SDLEvents\main.cpp(33,49): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\Eyusi\Downloads\SDLEvents\SDLEvents\main.cpp(158,16): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Eyusi\Downloads\SDLEvents\SDLEvents\main.cpp(164,17): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\Eyusi\Downloads\SDLEvents\SDLEvents\main.cpp(165,18): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+  SDLEvents.vcxproj -> C:\Users\Eyusi\Downloads\SDLEvents\SDLEvents\x64\Debug\SDLEvents.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
